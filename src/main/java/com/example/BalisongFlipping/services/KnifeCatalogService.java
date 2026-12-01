@@ -1,6 +1,8 @@
 package com.example.BalisongFlipping.services;
 
 import com.example.BalisongFlipping.dtos.catalogDtos.*;
+import com.example.BalisongFlipping.enums.knives.BladeStyle;
+import com.example.BalisongFlipping.enums.knives.KnifeType;
 import com.example.BalisongFlipping.modals.knifeCatalog.*;
 import com.example.BalisongFlipping.repositories.KnifeRepository;
 import com.example.BalisongFlipping.repositories.MakerRepository;
@@ -192,12 +194,17 @@ public class KnifeCatalogService {
     private String bladeStyleSummary(Knife knife) {
         List<String> styles = knife.getVersions().stream()
                 .flatMap(v -> v.getVariants().stream())
-                .map(KnifeVariant::getBladeStyle)
+                .map(this::bladeStyleLabel)
                 .filter(Objects::nonNull)
-                .map(this::humanize)
                 .distinct()
                 .collect(Collectors.toList());
         return String.join(" / ", styles);
+    }
+
+    private String bladeStyleLabel(KnifeVariant variant) {
+        BladeStyle style = variant.getBladeStyle();
+        if (style != null && style != BladeStyle.UNKNOWN) return humanize(style);
+        return variant.getType() == KnifeType.TRAINER ? "Trainer" : null;
     }
 
     private String handleMaterialSummary(Knife knife) {
