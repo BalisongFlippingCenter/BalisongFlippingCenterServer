@@ -254,6 +254,25 @@ class KnifeCatalogServiceTest {
     }
 
     @Test
+    void toSummaryLabelsTrainersWithoutARecognizedStyleAsTrainer() {
+        KnifeVariant unstyledTrainer = variant(null, null, null);
+        unstyledTrainer.setType(KnifeType.TRAINER);
+        KnifeVariant unknownTrainer = variant(BladeStyle.UNKNOWN, null, null);
+        unknownTrainer.setType(KnifeType.TRAINER);
+        KnifeVariant styledTrainer = variant(BladeStyle.JAPANESE_TANTO, null, null);
+        styledTrainer.setType(KnifeType.TRAINER);
+        KnifeVariant unknownLive = variant(BladeStyle.UNKNOWN, null, null);
+        unknownLive.setType(KnifeType.LIVE_BLADE);
+        KnifeVariant tanto = variant(BladeStyle.TANTO, null, null);
+        tanto.setType(KnifeType.LIVE_BLADE);
+        Knife k = knife("krake", "Krake", maker("squid", "Squid"), List.of(
+                version(null, null, 2020, false, List.of(tanto, unknownLive, unstyledTrainer, unknownTrainer, styledTrainer))));
+        when(knifeRepository.findBySlug("krake")).thenReturn(Optional.of(k));
+
+        assertEquals("Tanto / Trainer / Japanese Tanto", knifeCatalogService.getKnifeBySlug("krake").bladeStyleSummary());
+    }
+
+    @Test
     void toSummaryFormatsPriceRangeAsSingleValueWhenAllEqual() {
         Knife k = knife("mako", "Mako", maker("squid", "Squid"), List.of(
                 version(null, null, 2020, false, List.of(variant(null, null, 150.0), variant(null, null, 150.0)))));
