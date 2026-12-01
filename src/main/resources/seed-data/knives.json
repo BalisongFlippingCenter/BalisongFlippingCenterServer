@@ -25,7 +25,7 @@
         "handleMaterial": "6061 Aluminum",
         "handleFinish": "Bead Blasted",
         "variants": [
-          { "variantSlug": "bottle-opener", "type": "trainer", "label": "Bottle Opener", "msrp": "119.99", "bladeStyle": "Trainer" }
+          { "variantSlug": "bottle-opener", "type": "trainer", "label": "Bottle Opener", "msrp": "119.99", "bladeStyle": "Trainer", "bladeMaterial": "410 Stainless Steel" }
         ],
         "whereToFind": [
           { "label": "Squid Industries", "url": "https://www.squidindustries.co", "type": "official", "note": "Available directly from the maker, including Inked, Sapphire, and Topaz cosmetic variants." },
@@ -59,7 +59,7 @@
         "handleMaterial": "6061 Aluminum",
         "handleFinish": "Bead Blasted",
         "variants": [
-          { "variantSlug": "standard", "type": "trainer", "label": "Squidtrainer V4", "msrp": "174.99", "bladeStyle": "Trainer" }
+          { "variantSlug": "standard", "type": "trainer", "label": "Squidtrainer V4", "msrp": "174.99", "bladeStyle": "Trainer", "bladeMaterial": "410 Stainless Steel" }
         ],
         "whereToFind": [
           { "label": "Squid Industries", "url": "https://www.squidindustries.co", "type": "official", "note": "Available directly from the maker, including Inked and Topaz cosmetic variants and a build-to-order option." },
@@ -93,7 +93,7 @@
         "handleMaterial": "6AL-4V Titanium",
         "handleFinish": "Stonewash",
         "variants": [
-          { "variantSlug": "trainer",  "type": "trainer", "label": "Trainer", "msrp": "474.99", "bladeStyle": "Trainer" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "474.99", "bladeStyle": "Trainer", "bladeMaterial": "410 Stainless Steel" },
           { "variantSlug": "tanto",    "type": "live",    "label": "Tanto",   "msrp": "750",    "bladeStyle": "Tanto", "bladeMaterial": "S35VN" },
           { "variantSlug": "bowie",    "type": "live",    "label": "Bowie",   "msrp": "750",    "bladeStyle": "Bowie", "bladeMaterial": "S35VN" }
         ],
@@ -118,7 +118,7 @@
         "versionSlug": "standard",
         "version": "Standard",
         "discontinued": false,
-        "releaseYear": null,
+        "releaseYear": 2017,
         "description": "The Squiddy is Squid Industries' entry-level trainer and the industry's first CNC-machined balisong made entirely from CPVC plastic. Despite its low price, the maker positions it as offering balance comparable to premium models, with steel rods at the handle ends for feel and momentum. It has no sharp edges and is TSA-compatible for travel, making it a common recommendation for total beginners.",
         "overallLength": "10",
         "weight": "2.5",
@@ -131,7 +131,7 @@
         "handleMaterial": "CPVC Plastic",
         "handleFinish": "Plain",
         "variants": [
-          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "49.99", "bladeStyle": "Trainer" }
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "49.99", "bladeStyle": "Trainer", "bladeMaterial": "CPVC Plastic" }
         ],
         "whereToFind": [
           { "label": "Squid Industries", "url": "https://www.squidindustries.co", "type": "official", "note": "Available directly from the maker, including U, B, WH, and metal (Squiddy-AL) variants." },
@@ -166,7 +166,7 @@
         "handleMaterial": "7075 Aluminum",
         "handleFinish": "Anodized",
         "variants": [
-          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "219.99", "bladeStyle": "Trainer" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "219.99", "bladeStyle": "Trainer", "bladeMaterial": "410 Stainless Steel" },
           { "variantSlug": "tanto",   "type": "live",    "label": "Tanto",   "msrp": "265",    "bladeStyle": "Tanto",   "bladeMaterial": "AEB-L" },
           { "variantSlug": "bowie",   "type": "live",    "label": "Bowie",   "msrp": "265",    "bladeStyle": "Bowie",   "bladeMaterial": "AEB-L" },
           { "variantSlug": "weehawk", "type": "live",    "label": "Weehawk", "msrp": "265",    "bladeStyle": "Weehawk", "bladeMaterial": "AEB-L" }
@@ -205,7 +205,7 @@
         "handleMaterial": "6AL-4V Titanium",
         "handleFinish": "Satin",
         "variants": [
-          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "365",  "bladeStyle": "Trainer" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "365", "bladeStyle": "Trainer", "bladeMaterial": "410 Stainless Steel" },
           { "variantSlug": "tanto",   "type": "live",    "label": "Tanto",   "msrp": "410",  "bladeStyle": "Tanto",   "bladeMaterial": "AEB-L" },
           { "variantSlug": "bowie",   "type": "live",    "label": "Bowie",   "msrp": "410",  "bladeStyle": "Bowie",   "bladeMaterial": "AEB-L" },
           { "variantSlug": "weehawk", "type": "live",    "label": "Weehawk", "msrp": "410",  "bladeStyle": "Weehawk", "bladeMaterial": "AEB-L" }
@@ -279,7 +279,7 @@
         "handleMaterial": "6AL-4V Titanium",
         "handleFinish": "Stonewash",
         "variants": [
-          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (Bottle Opener)", "msrp": "399.99", "bladeStyle": "Trainer" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (Bottle Opener)", "msrp": "399.99", "bladeStyle": "Trainer", "bladeMaterial": "410 Stainless Steel" },
           { "variantSlug": "tanto",   "type": "live",    "label": "Tanto",                   "msrp": "500",    "bladeStyle": "Tanto", "bladeMaterial": "CPM 154" }
         ],
         "whereToFind": [
@@ -639,7 +639,7 @@
         "versionSlug": "channel",
         "version": "Channel",
         "discontinued": false,
-        "releaseYear": null,
+        "releaseYear": 2019,
         "description": "The Channel Alpha Beast keeps the Alpha Beast's geometry but swaps the sandwich build for one-piece titanium channel handles, which makes it slightly heavier at 5.20 oz. It comes with a 154CM clip point, Alt, or latchless Bowie blade, with green-anodized and acid-washed editions, and sells in drops.",
         "overallLength": "9.875",
         "weight": "5.20",
@@ -689,7 +689,7 @@
         "handleFinish": "Plain",
         "variants": [
           { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "379.99", "bladeStyle": "Tanto", "bladeMaterial": "154CM" },
-          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (Block Spacers)", "msrp": "369.99", "bladeStyle": "Trainer" }
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (Block Spacers)", "msrp": "369.99", "bladeStyle": "Trainer", "bladeMaterial": "154CM" }
         ],
         "whereToFind": [
           { "label": "BladeRunnerS Systems", "url": "https://www.bladerunnerssystems.com", "type": "official", "note": "Sold directly in drops; frequently sold out." },
@@ -710,7 +710,7 @@
         "versionSlug": "stainless",
         "version": "Stainless",
         "discontinued": false,
-        "releaseYear": null,
+        "releaseYear": 2016,
         "description": "The Barebones is BRS's affordable model, designed to perform like the Alpha Beast and Replicant without the extras. Skeletonized all-stainless-steel handles, hardware, and latch make it the heaviest of the three, paired with a 154CM blade in BRS's bayonet grind.",
         "overallLength": "9.875",
         "weight": "5.7",
@@ -734,7 +734,7 @@
         "versionSlug": "aluminum-channel",
         "version": "Aluminum Channel",
         "discontinued": false,
-        "releaseYear": null,
+        "releaseYear": 2021,
         "description": "The Aluminum Channel Barebones swaps the stainless handles for 7075 aluminum channel handles with bushings and zen pins (no tang pin), making it the lightest knife in the BRS lineup at 4.06 oz. It comes as a 154CM bayonet live blade or a trainer. Blemished units with cosmetic finish spots are sold at a discount, as-is and without warranty.",
         "overallLength": "9.875",
         "weight": "4.06",
@@ -748,7 +748,7 @@
         "handleFinish": "Stonewash",
         "variants": [
           { "variantSlug": "bayonet", "type": "live", "label": "Bayonet", "msrp": "269.99", "bladeStyle": "Other", "bladeMaterial": "154CM" },
-          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "259.99", "bladeStyle": "Trainer" }
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "259.99", "bladeStyle": "Trainer", "bladeMaterial": "154CM" }
         ],
         "whereToFind": [
           { "label": "BladeRunnerS Systems", "url": "https://www.bladerunnerssystems.com", "type": "official", "note": "In stock directly from the maker, including discounted blemished units sold as-is." },
@@ -759,7 +759,7 @@
         "versionSlug": "titanium",
         "version": "Tibones",
         "discontinued": false,
-        "releaseYear": null,
+        "releaseYear": 2020,
         "description": "The Tibones is BRS's titanium take on the Barebones: titanium sandwich handles on a bushing system with the v2 Barebones blade, a 154CM upswept tanto with a crowned spine. At 4.3 oz it is a nimble flipper, offered in stonewash, green-anodized, and splatter-anodized finishes.",
         "overallLength": "9.875",
         "weight": "4.3",
