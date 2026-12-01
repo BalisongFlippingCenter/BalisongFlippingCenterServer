@@ -780,5 +780,624 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "nabalis-vulp",
+    "name": "Vulp",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": "Vulp",
+    "bladeStyle": null,
+    "priceRange": "$65–$75",
+    "versions": [
+      {
+        "versionSlug": "teflon-coated",
+        "version": "Teflon-Coated",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "The Teflon-coated Vulp upgrades the handles from 6061 to 7075 aluminum and adds a Teflon coating to both the handles and the 420 stainless trainer blade, while keeping the original Vulp's geometry, zen pins, bushing pivot, and light handle bias.",
+        "overallLength": "9.92",
+        "weight": "3.92",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "74.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker in five Teflon-coated colorways." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "original",
+        "version": "Original",
+        "discontinued": false,
+        "releaseYear": 2022,
+        "description": "The Vulp is Nabalis' collaboration with balisong YouTuber Will Hirsch and one of the brand's best sellers. It uses anodized, bead-blasted 6061 aluminum channel handles with zen pins, a bushing pivot, and a dull 420 heat-treated stainless trainer blade, with a light handle bias (35.5mm from pivot center). A 2026 production batch of the red and green colorways shipped without the bead-blasted finish.",
+        "overallLength": "9.92",
+        "weight": "3.88",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "64.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker in seven anodized colorways, with optional stand bundles." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-vulp-pro",
+    "name": "Vulp Pro",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": "Vulp",
+    "bladeStyle": "Bowie",
+    "priceRange": "$140–$160",
+    "versions": [
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": false,
+        "releaseYear": 2023,
+        "description": "The Vulp Pro is the upgraded Vulp, co-designed with Will Hirsch. Compared with the Vulp, the blade was redesigned for more tip weight and upgraded from 420 to 440C stainless, the handles moved from 6061 to 7075 aluminum with G-10 inlays for grip and modularity, and the balance shifted to a moderate handle bias (36mm from pivot center). The handles have an anodized polished satin finish, speed channels, and jimping. The False Edge edition swaps in a solid AUS-10 bowie blade with a black-oxide false edge and a ladder pattern in place of the cutouts.",
+        "overallLength": "9.92",
+        "weight": "3.92",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "G-10 / 7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "standard", "type": "trainer", "label": "Standard", "msrp": "139.99", "bladeMaterial": "440C" },
+          { "variantSlug": "false-edge", "type": "trainer", "label": "False Edge", "msrp": "159.99", "bladeStyle": "Bowie", "bladeMaterial": "AUS-10" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Standard and False Edge editions available directly from the maker, with optional stand bundles." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-vulp-360",
+    "name": "Vulp 360",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": "Vulp",
+    "bladeStyle": null,
+    "priceRange": "$55",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Vulp 360 is a bladeless take on the Vulp, co-designed with Will Hirsch: a short converter piece replaces the blade so it can be flipped with no blade at all. It shares the Vulp's anodized, bead-blasted 6061 aluminum channel handles, zen pins, and bushing pivot. A standalone converter is also sold to fit an existing Vulp.",
+        "overallLength": "5.92",
+        "weight": "3.08",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "54.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker; the converter is also sold separately for existing Vulps." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-wing",
+    "name": "Wing",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$120–$129",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2023,
+        "description": "The Wing is a 7075 aluminum channel trainer with anodized gradient handles, 416 stainless hardware, a precision bushing pivot, and wing-shaped cutouts in a mirror-polished 440C trainer blade. It has a strong handle bias (38mm from pivot center) and is hand-assembled for minimal play, tap, and blade rub. The False Edge edition uses a bead-blasted blade, weighs slightly more (4.1 oz), and has a moderate handle bias.",
+        "overallLength": "10.28",
+        "weight": "3.9",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "standard", "type": "trainer", "label": "Standard", "msrp": "119.9", "bladeMaterial": "440C" },
+          { "variantSlug": "false-edge", "type": "trainer", "label": "False Edge", "msrp": "129", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Standard and False Edge editions available directly from the maker, with optional stand bundles." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-hydra",
+    "name": "Hydra",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": "Japanese Tanto / Bowie",
+    "priceRange": "$139",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2023,
+        "description": "The Hydra is a 7075 aluminum channel trainer with anodized fade handles, offered with a choice of Japanese tanto or bowie trainer blades in stonewashed 440C stainless. It uses zen pins, a bushing pivot, and has a light handle bias. Specs listed are for the bowie; the tanto runs 10.27\" overall and 4.05 oz. Replacement Hydra blades are sold separately.",
+        "overallLength": "10.23",
+        "weight": "3.98",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "tanto", "type": "trainer", "label": "Tanto", "msrp": "139", "bladeStyle": "Japanese Tanto", "bladeMaterial": "440C" },
+          { "variantSlug": "bowie", "type": "trainer", "label": "Bowie", "msrp": "139", "bladeStyle": "Bowie", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker in five colorways, with either blade shape." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-canyon",
+    "name": "Canyon",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$40–$50",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "The Canyon is an all-stainless trainer, with pinless channel handles and a trainer blade both made from 420 heat-treated stainless steel, a bushing pivot, and a moderate handle bias. It comes in Bead Blast Silver or Acid Wash Black. The False Edge edition adds a false live edge to the blade.",
+        "overallLength": "10.12",
+        "weight": "4.33",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Pinless",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Stainless Steel",
+        "handleFinish": "Bead Blasted",
+        "variants": [
+          { "variantSlug": "standard", "type": "trainer", "label": "Standard", "msrp": "39.99", "bladeMaterial": "Stainless Steel" },
+          { "variantSlug": "false-edge", "type": "trainer", "label": "False Edge", "msrp": "49.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Standard and False Edge editions available directly from the maker." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-cheese",
+    "name": "Cheese",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$75",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "The Cheese is Nabalis' beginner- and public-friendly metal trainer, with a cheese-themed design meant to look cute and harmless. It uses Teflon-coated 7075 aluminum channel handles and a Teflon-coated 420 stainless trainer blade, zen pins, a bushing pivot, and a light handle bias.",
+        "overallLength": "9.88",
+        "weight": "3.98",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "74.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker in several pastel colorways." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-extrusion",
+    "name": "Extrusion",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": "Extrusion",
+    "bladeStyle": null,
+    "priceRange": "$50",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Extrusion was a full-aluminum, public-friendly trainer built using Nabalis' aluminum extrusion process, with 6063 aluminum channel handles and a 7075 aluminum trainer blade, both anodized and laser-patterned. It used zen pins and a bushing pivot with neutral balance. It has been retired and succeeded by the Extrusion 2 (Impulse).",
+        "overallLength": "10.07",
+        "weight": "3.6",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "49.99", "bladeMaterial": "7075 Aluminum" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Retired by Nabalis — check BST communities, eBay, and Reddit r/balisong for used listings." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-impulse",
+    "name": "Impulse (Extrusion 2)",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": "Extrusion",
+    "bladeStyle": null,
+    "priceRange": "$40–$50",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Impulse, also sold as The Extrusion 2, is the successor to the Extrusion: an entry-level trainer with anodized 6063-T6 aluminum channel handles, a polished 420 stainless trainer blade, zen pins, a bushing pivot, and neutral balance. The False Edge edition adds a false live edge, with some colorways in black QPQ and hand-distressed finishes.",
+        "overallLength": "10.03",
+        "weight": "3.56",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "standard", "type": "trainer", "label": "Standard", "msrp": "39.99", "bladeMaterial": "Stainless Steel" },
+          { "variantSlug": "false-edge", "type": "trainer", "label": "False Edge", "msrp": "49.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Standard and False Edge editions available directly from the maker in many colorways." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-cat",
+    "name": "Cat",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$65",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Cat is a cat-themed trainer designed in collaboration with Seongbae. It uses 7075 aluminum channel handles (Teflon-coated or anodized depending on colorway), a QPQ-finished 420 stainless trainer blade, zen pins, and a bushing pivot. Weight runs 3.81–3.93 oz depending on finish, and the balance can be set between 34.5 and 37mm from pivot center.",
+        "overallLength": "9.92",
+        "weight": "3.81",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "65", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker in five colorways, with optional stand bundles." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-crescent",
+    "name": "Crescent",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$76",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Crescent came out of Nabalis' 2025 Create With Nabalis community design contest, where winning designs are put into production. It uses 7075 aluminum channel handles with an anodized polished satin finish and replaceable G-10 inlays, a 420C stainless trainer blade (QPQ black on dark colorways), zen pins, a bushing pivot, and a light handle bias.",
+        "overallLength": "10.04",
+        "weight": "3.45",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "G-10 / 7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "75.9", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker in six colorways." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-riptide",
+    "name": "Riptide",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$100",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Riptide is a winning design from the 2026 Create With Nabalis community contest. It has sandwich-construction handles of 7075 aluminum and G-10 with an anodized polished satin finish, a 440C stainless trainer blade with a QPQ salt-bath nitrocarburized finish, zen pins, and a bushing pivot. Nabalis publishes open-source 3D print files for some Riptide parts.",
+        "overallLength": "10.24",
+        "weight": "3.63",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "G-10 / 7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "99.9", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-reverie",
+    "name": "Reverie",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$70",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "The Reverie is a limited-edition design from the 2024 Create With Nabalis community contest. It has anodized 7075 aluminum channel handles, a polished 420 stainless trainer blade, zen pins, a bushing pivot, and a light handle bias (35.9–37.9mm from pivot center). A Thunder Pattern edition is also offered.",
+        "overallLength": "9.92",
+        "weight": "3.88",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "69.9", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Nabalis", "url": "https://www.nabalis.com", "type": "official", "note": "Available directly from the maker, including a Thunder Pattern edition." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-overlord",
+    "name": "Overlord",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$70",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Overlord was a limited-edition design from the 2024 Create With Nabalis community contest, and one of the few sandwich-construction Nabalis trainers. It used anodized 6061 aluminum handles, a polished 420 stainless trainer blade, zen pins, a bushing pivot, and a light handle bias (38mm from pivot center). The limited run has sold out.",
+        "overallLength": "9.92",
+        "weight": "3.97",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "69.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Limited edition, sold out — check BST communities, eBay, and Reddit r/balisong for used listings." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-bird-of-prey",
+    "name": "Bird of Prey",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$130",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Bird of Prey was a design from the 2024 Create With Nabalis community contest, with chanwich-construction anodized 7075 aluminum handles, a polished 440C stainless trainer blade, zen pins, a bushing pivot, and a light handle bias (38mm from pivot center). Nabalis lists its weight as 97.2–100.5g. It has sold out.",
+        "overallLength": "9.92",
+        "weight": "3.49",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "129.99", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Sold out — check BST communities, eBay, and Reddit r/balisong for used listings." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-morse",
+    "name": "Morse",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$60",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": true,
+        "releaseYear": 2022,
+        "description": "The Morse was Nabalis' first 6061 aluminum trainer, with a handle pattern of dots and dashes inspired by Morse code. It used 6061 aluminum channel handles, a dull 420C stainless trainer blade, zen pins, and a professionally tuned bushing pivot, with a slight handle bias. It was designed with community input and has since been retired.",
+        "overallLength": "9.45",
+        "weight": "4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "59.99", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Retired by Nabalis — check BST communities, eBay, and Reddit r/balisong for used listings." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nabalis-trident",
+    "name": "Trident",
+    "maker": "Nabalis",
+    "makerSlug": "nabalis",
+    "family": null,
+    "bladeStyle": null,
+    "priceRange": "$139",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "v1",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Trident was a 7075 aluminum channel trainer with G-10 laminate overlays for grip, designed to ring like a tuning fork when flipped. It had a stonewashed 440 heat-treated stainless trainer blade, zen pins, a bushing pivot, and neutral balance, with extra pivot screws and bushings at the handle ends acting as counterweights. It has been retired.",
+        "overallLength": "9.72",
+        "weight": "3.66",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "hasModularBalance": false,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "G-10 / 7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "139", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Retired by Nabalis — check BST communities, eBay, and Reddit r/balisong for used listings." }
+        ]
+      }
+    ]
   }
 ]
