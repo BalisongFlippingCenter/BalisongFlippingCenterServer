@@ -1850,11 +1850,11 @@
     "priceRange": "$320–$420",
     "versions": [
       {
-        "versionSlug": "composite",
-        "version": "Composite",
+        "versionSlug": "g10",
+        "version": "G10",
         "discontinued": false,
         "releaseYear": null,
-        "description": "The Orca Trainer puts the V1 Orca handle profile in G10 or Ultem with a titanium trainer blade. It runs on bushings, with steel thrust washers in the blade so the pivot area of the titanium doesn't wear. The G10 unit weighs 3.15 oz and the Ultem unit 2.49 oz, and JK calls the Ultem an infamous flipper. G10 colors and laminates are $320–$380; Ultem and some titanium-accented configurations are up to $420. The current run is billed as the last of the composite Orca Trainers.",
+        "description": "The G10 Orca Trainer puts the V1 Orca handle profile in G10 with a titanium trainer blade. It runs on bushings, with steel thrust washers in the blade so the pivot area of the titanium doesn't wear. It weighs 3.15 oz and comes in black, jade, or cream G10 and laminates, paired with anodized, blackened, or zirblast titanium, for $320–$380. The current run is billed as the last of the composite Orca Trainers.",
         "latchType": "Unknown",
         "pinSystem": "Unknown",
         "balanceValue": null,
@@ -1870,6 +1870,30 @@
         ],
         "whereToFind": [
           { "label": "JK Design", "url": "https://jkdesign.us/product/composite-ti-orca-trainer/", "type": "official", "note": "Final run sold direct." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "ultem",
+        "version": "Ultem",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The Ultem Orca Trainer has translucent butterscotch Ultem (PEI) handles in the V1 Orca profile, paired with a lightweight zirblast titanium trainer blade. At 2.49 oz it is the lightest JK knife, and JK calls it an infamous flipper. Like the G10 version it runs on bushings, with steel thrust washers in the blade to protect the titanium pivot area. It is part of the last run of composite Orca Trainers.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.937",
+        "weight": "2.49",
+        "hasModularBalance": false,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "Ultem",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (lightweight Ti blade)", "msrp": "420.00", "bladeMaterial": "Titanium" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/composite-ti-orca-trainer/", "type": "official", "note": "Final run sold direct; listed as Butterscotch Ultem." },
           { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
         ]
       }
