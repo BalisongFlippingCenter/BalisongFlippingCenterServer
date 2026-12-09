@@ -703,8 +703,9 @@
     "name": "Barebones",
     "maker": "BladeRunnerS Systems (BRS)",
     "makerSlug": "brs",
-    "bladeStyle": "Bayonet / Upswept Tanto",
-    "priceRange": "$224.99–$359.99",
+    "family": "Barebones",
+    "bladeStyle": "Bayonet",
+    "priceRange": "$224.99–$269.99",
     "versions": [
       {
         "versionSlug": "stainless",
@@ -754,13 +755,24 @@
           { "label": "BladeRunnerS Systems", "url": "https://www.bladerunnerssystems.com", "type": "official", "note": "In stock directly from the maker, including discounted blemished units sold as-is." },
           { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
         ]
-      },
+      }
+    ]
+  },
+  {
+    "slug": "brs-tibones",
+    "name": "Tibones",
+    "maker": "BladeRunnerS Systems (BRS)",
+    "makerSlug": "brs",
+    "family": "Barebones",
+    "bladeStyle": "Upswept Tanto",
+    "priceRange": "$359.99",
+    "versions": [
       {
-        "versionSlug": "titanium",
-        "version": "Tibones",
+        "versionSlug": "standard",
+        "version": "Standard",
         "discontinued": false,
         "releaseYear": 2020,
-        "description": "The Tibones is BRS's titanium take on the Barebones: titanium sandwich handles on a bushing system with the v2 Barebones blade, a 154CM upswept tanto with a crowned spine. At 4.3 oz it is a nimble flipper, offered in stonewash, green-anodized, and splatter-anodized finishes.",
+        "description": "The Tibones is BRS's titanium take on the Barebones, sold as its own model: titanium sandwich handles on a bushing system with the v2 Barebones blade, a 154CM upswept tanto with a crowned spine. At 4.3 oz it is a nimble flipper, offered in stonewash, green-anodized, and splatter-anodized finishes.",
         "overallLength": "9.875",
         "weight": "4.3",
         "pivotSystem": "Bushing",
