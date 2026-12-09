@@ -63,5 +63,18 @@
     "youtubeUrl": null,
     "facebookUrl": null,
     "twitterUrl": null
+  },
+  {
+    "slug": "ldy",
+    "name": "LDY Balisong",
+    "country": "China",
+    "knownFor": "Budget-performance aluminum flippers like the Sirius, Orion, and Kite AL, alongside titanium models such as the Kite Ti, Vixen, and Lyric, with published measurements for most models, an open-source 3D-printed trainer, and yearly LDY flipping competitions.",
+    "officialSiteUrl": "https://ldybalisong.net",
+    "logoUrl": null,
+    "foundedYear": null,
+    "instagramUrl": null,
+    "youtubeUrl": "https://www.youtube.com/@LDYOfficial",
+    "facebookUrl": null,
+    "twitterUrl": null
   }
 ]

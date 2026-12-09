@@ -2033,5 +2033,609 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "ldy-sirius",
+    "name": "Sirius",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Sirius",
+    "bladeStyle": "Tanto / Kukri",
+    "priceRange": "$126–$159",
+    "versions": [
+      {
+        "versionSlug": "v3",
+        "version": "V3",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Sirius is LDY's long-running aluminum flagship. The V3 is a channel build in 7075 aluminum on a bushing system, with a 440C live blade or 3Cr13 trainer, 256.35 mm (10.09\") open and 111.9 g. Its handles are anodized or ceramic coated.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.09",
+        "weight": "3.95",
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "149.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "129.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v4",
+        "version": "V4",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Sirius V4 offered a 440C tanto (256.3 mm / 10.09\" open, 110.6 g) or kukri (252.8 mm open, 108.8 g) blade in 7075 aluminum handles, sold in solid and Matrix or splash-ink anodized colorways for $149–$159. A Ti-plated blade edition, the Sirius Ti-Plate, had a dark corrosion-resistant finish between DLC and acid wash.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.09",
+        "weight": "3.90",
+        "handleConstruction": "Unknown",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "149.00", "bladeStyle": "Tanto", "bladeMaterial": "440C" },
+          { "variantSlug": "kukri", "type": "live", "label": "Kukri", "msrp": "149.00", "bladeStyle": "Kukri", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v4-5",
+        "version": "V4.5",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Sirius V4.5 refines the V4's blade and handle texture, with grooved Vertical or Diagonal handle patterns for grip (no functional difference between them). It keeps 7075 aluminum handles and 440C blades in tanto, stonewashed tanto, and kukri, plus a trainer. LDY's published V4 figures are 256.3 mm (10.09\") open and 110.6 g for the tanto.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.09",
+        "weight": "3.90",
+        "handleConstruction": "Unknown",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "156.00", "bladeStyle": "Tanto", "bladeMaterial": "440C" },
+          { "variantSlug": "kukri", "type": "live", "label": "Kukri", "msrp": "156.00", "bladeStyle": "Kukri", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "126.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/sirius-v4-5", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-corvus",
+    "name": "Corvus",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Sirius",
+    "bladeStyle": "Other",
+    "priceRange": "$129–$139",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Corvus was LDY's experimental balisong, a limited run of 280 units made before the final Sirius design, whose best elements LDY folded into the Sirius. It is a 7075 aluminum channel build on a bushing system, 254.39 mm (10.02\") open. The 440C live version weighs 117 g and the 3Cr13 trainer 113.4 g. Blades are Ti-plated, in standard or blackened finishes.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "4.13",
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "139.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "129.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-orion",
+    "name": "Orion",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$75–$105",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Orion is LDY's budget aluminum line. The V1 is a 7075 aluminum sandwich build on bushings, 254.46 mm (10.02\") open and 110.2 g, with a 440C live blade or 3Cr13 trainer.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "3.89",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "75.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v1-5",
+        "version": "V1.5",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Orion V1.5 brought new blade shapes, an adjustable weighted spacer on the trainer, reinforced pivots, precision bushings, and tested washers. It is 254.4 mm (10.02\") open and 105.7 g, in 7075 aluminum with a two-stage anodized finish on some colorways. A related Orion-S used a 'candwich' build.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "3.73",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "75.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Orion V2 rebalances the Orion toward neutral using carbon fiber spacers while keeping its momentum. It adds redesigned pivots and screws and functional side jimping. LDY hasn't published V2 measurements, so length and weight here are the V1.5's (254.4 mm, 105.7 g) on the same 140 mm handle.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "3.73",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "85.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/orion-v2-live", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2-5",
+        "version": "V2.5",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Orion V2.5 refines the V2's neutral balance and momentum, and adds an adjustable weight system, stronger side jimping, and distinct acoustics. LDY hasn't published V2.5 measurements, so length and weight here are the V1.5's (254.4 mm, 105.7 g) on the same 140 mm handle.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.02",
+        "weight": "3.73",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "99.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "89.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/orion-v2-5-live", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-kite-al",
+    "name": "Kite AL",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Kite",
+    "bladeStyle": "Other / Reverse Tanto",
+    "priceRange": "$69–$95",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": 2025,
+        "description": "The aluminum Kite turned the Kite-Beta's feedback into a budget-performance flipper, in a limited run of 280. It has 7075 aluminum channel liners with outer G10 scales on a bushing system and 142 mm handles. The 440C live version is 256.6 mm (10.10\") open and 117.2 g; the 3Cr13 trainer is 254.5 mm and 115.4 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.10",
+        "weight": "4.13",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "G-10 / Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "79.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "69.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v1-5",
+        "version": "V1.5",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Kite AL V1.5 is lighter than the V1 and closer to neutral. It adds an adjustable weight system, dual-stage CNC tolerances, anti-pinch pivot protection, dual-side reinforced pivots, and tuned acoustics, with 7075 aluminum channel liners and G10 scales. The OG blade is 256 mm (10.08\") open and 108.2 g, and the reverse tanto 254 mm and 107.8 g, both in 9Cr18 steel. The trainer (256 mm, 106.6 g) doubles as a bottle opener.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.08",
+        "weight": "3.82",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "G-10 / Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "og", "type": "live", "label": "OG", "msrp": "85.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "reverse-tanto", "type": "live", "label": "Reverse Tanto", "msrp": "85.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer / Bottle Opener", "msrp": "75.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/kite-al-v1-5-live-og", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-kite-ti",
+    "name": "Kite Ti",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Kite",
+    "bladeStyle": "Other / Reverse Tanto",
+    "priceRange": "$199–$249",
+    "versions": [
+      {
+        "versionSlug": "beta",
+        "version": "Kite-Beta",
+        "discontinued": true,
+        "releaseYear": 2025,
+        "description": "Kite-Beta was LDY's experimental titanium prototype, with a planned first run of 256 units. It uses heat-crystallized and anodized 6Al-4V titanium channel-liner handles with carbon fiber scales, a pinless build on bushings, and a 440C blade. It is 254 mm (10\") open and 115 g. It was LDY's first attempt at heat-treating titanium to strengthen a pinless design.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Pinless",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.00",
+        "weight": "4.06",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "og", "type": "live", "label": "OG", "msrp": "219.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "superstock", "type": "live", "label": "Superstock", "msrp": "249.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "production",
+        "version": "Production",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The production Kite Ti returned after a year of testing, and is much lighter than the Beta. It keeps 6Al-4V titanium channel liners, a pinless build, and bushings. With carbon fiber scales it weighs about 91 g (3.22 oz); with G10 Damascus scales, about 99 g. It comes with an OG or reverse tanto live blade, or as a trainer. LDY hasn't published its length, so the Beta's 254 mm is used here.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Pinless",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.00",
+        "weight": "3.22",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "og", "type": "live", "label": "OG", "msrp": "219.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "reverse-tanto", "type": "live", "label": "Reverse Tanto", "msrp": "219.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "199.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/kite-ti-live-og", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-cygnus",
+    "name": "Cygnus",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$289–$569",
+    "versions": [
+      {
+        "versionSlug": "al",
+        "version": "AL",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Cygnus is LDY's multi-material sandwich design. The Cygnus-AL brings it to 7075 aluminum with silver-weave carbon fiber, built to order. It is 256.9 mm (10.11\") open and 109.6 g, with a 440C blade on bushings. The original Cygnus paired G10 or carbon fiber with 6Al-4V and TC21 titanium, an S35VN live blade, and zen pins (110.2 g).",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.11",
+        "weight": "3.87",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "289.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "evo",
+        "version": "EVO",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Cygnus EVO was a numbered run of 20 titanium Cygnus builds with carbon fiber and a set of swappable weights. LDY published measurements only for the titanium Cygnus it is based on: a sandwich of G10 or carbon fiber with 6Al-4V and TC21 titanium, zen pins, bushings, and an S35VN blade, 256.9 mm (10.11\") open and 110.2 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.11",
+        "weight": "3.89",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "569.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-vixen",
+    "name": "Vixen",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$360–$460",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Vixen is LDY's titanium flipper, sold as numbered custom-anodized builds as a live blade or a trainer, and used as a top prize in LDY's flipping competitions. A dealer lists it at 10\" open with a 4.4\" blade and 4.7 oz. LDY sells replacement Vixen hardware.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.0",
+        "weight": "4.7",
+        "handleConstruction": "Unknown",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "460.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "360.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-frank",
+    "name": "Frank",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$32.99–$129",
+    "versions": [
+      {
+        "versionSlug": "original",
+        "version": "Original",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "Frank is LDY's character-shaped fun project, a run of 250 units. Its cute head hides a flipper's edge and a deliberate tip weight. It has a refined chanwich build in 7075 aluminum on bushings, a 127 mm 440C blade, and 140 mm handles, for 254 mm (10\") open and 115.8 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.00",
+        "weight": "4.08",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Flipper's Edge", "msrp": "129.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/ldy-frank", "type": "official", "note": "Sold direct." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "frank-p",
+        "version": "Frank-P",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "Frank-P is a plastic flipping-toy version of Frank, safe to flip anywhere. It has a POM (acetal) body with titanium plates (not glued, so you can remove them for custom anodizing) and steel weights and pivots. It is 253.5 mm (9.98\") open and only 73.6 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "9.98",
+        "weight": "2.60",
+        "handleConstruction": "Other",
+        "handleMaterial": "Acetal",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "32.99", "bladeMaterial": "Acetal" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-vega",
+    "name": "Vega",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$95",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2025,
+        "description": "The Vega is an LDY limited run of 229 units that debuted during the 2025 LDY Competition. It pairs G10 handles with titanium channel spacers in a new construction, with a 440C blade, 262.3 mm (10.33\") open and 103.3 g. Each one came with LDY's premium balisong case.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.33",
+        "weight": "3.64",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "G-10 / Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-lyric",
+    "name": "Lyric",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$569",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Lyric is LDY's current flagship, mixing materials and machined in-house. It has TC21 titanium handles (stronger than standard TC4/Grade 5) with carbon fiber scales and a 131.4 mm S35VN blade. It is 259.8 mm (10.23\") open and 116–124 g depending on spacers. Included TC4 titanium spacers (3.28 g each) give handle bias, carbon fiber spacers (1.08 g) a light handle bias, and no spacers a neutral feel. Units are serial numbered.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.23",
+        "weight": "4.36",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "569.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/ldy-lyric", "type": "official", "note": "Sold direct as serial-numbered units." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-anser",
+    "name": "Anser",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$390–$999",
+    "versions": [
+      {
+        "versionSlug": "production",
+        "version": "Production",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Anser is an LDY x Will Hirsch collab, machined by LDY: a classic sandwich balisong in stonewashed Grade 5 (TC4) titanium with an adjustable weight system, close-to-neutral balance, and worry-stone ergonomic cutouts. Internal balance cutouts tune the acoustics, and multiple blade grinds add tip weight. The production version comes as a live blade or a false-edge trainer for $390–$420; numbered customs were $435 and up. LDY only says it's just over 4 oz and hasn't published a length, so 10\" and 4.1 oz are approximate.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.0",
+        "weight": "4.1",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Stonewash",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "420.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "false-edge", "type": "trainer", "label": "False Edge", "msrp": "390.00", "trainerBlade": "false_edge" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/ldy-x-wh-anser-production", "type": "official", "note": "Sold direct." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
   }
 ]
