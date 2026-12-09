@@ -1733,5 +1733,305 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "jk-design-embargo",
+    "name": "Embargo",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Upswept Recurve Clip Point",
+    "priceRange": "$750–$900",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2022,
+        "description": "The Embargo is JK Design's sandwich-built titanium flipper, designed in early 2021 and released at Blade Show 2022. Julian Klein combined the blade profile and grind of his favorite Emissary, the tang and face channels of the Orca, and the LiteTech's handle profile. It has 6Al-4V titanium handles with hidden zen pins, steel bushings with phosphor bronze washers, and an S35VN upswept recurve clip point blade, at just over 10\" open and 4.17–4.25 oz. Its visible weight system lets you add or move up to four pins along each handle end, and later runs added hole patterns and a range of finishes. The current drop is billed as the last round of Embargos.",
+        "latchType": "Unknown",
+        "pinSystem": "Hidden Zen Pins",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.25",
+        "weight": "4.2",
+        "hasModularBalance": true,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "upswept-recurve", "type": "live", "label": "Upswept Recurve Clip Point", "msrp": "750.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/embargo-balisong/", "type": "official", "note": "Final run sold direct, $750–$900 depending on configuration." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-regime",
+    "name": "Regime",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Teardrop / Spartan / Nighthawk",
+    "priceRange": "$250–$299",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Regime is JK Design's affordable flipper. Its 7075 aluminum handles and hardware are made on a Citizen Swiss lathe, which is what makes the price possible. It pairs a Nitro-V blade with in-house anodized or raw handles, at 10.06\" open and 3.4 oz. It was engineered to be as neutral as possible without its tail weights; adding them gives more momentum, and optional TPU handle inserts add more handle weight and change the sound. Blades come in Teardrop, Spartan (double edge), and Nighthawk shapes, plus a trainer. The first run (R1) sold for $299 in 2025; the current run is $250, with blemished units at $220.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.0625",
+        "weight": "3.42",
+        "hasModularBalance": true,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "teardrop", "type": "live", "label": "Teardrop", "msrp": "250.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "spartan", "type": "live", "label": "Spartan (Double Edge)", "msrp": "250.00", "bladeStyle": "Dagger", "bladeMaterial": "Other" },
+          { "variantSlug": "nighthawk", "type": "live", "label": "Nighthawk", "msrp": "250.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "250.00" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/embargo-balisong-copy/", "type": "official", "note": "Sold direct in drops; blemished units with slight handle color variation are discounted." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-orca",
+    "name": "Orca",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "family": "Orca",
+    "bladeStyle": "Recurve",
+    "priceRange": "$1,025–$1,075",
+    "versions": [
+      {
+        "versionSlug": "v1-5",
+        "version": "V1.5",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Orca is JK Design's titanium channel flipper, made in several runs: the original (only 12 were made), the V2 with full-channel handles, and the V1.5. The V1.5 has 6Al-4V titanium handles, an S35VN blade, steel bushings with phosphor bronze washers, 9.94\" open length, and 4.2–4.3 oz weight. Each of its 8 configurations offered a choice of full channel, V1 speed channel, double slot speed channel, or channel holes. Grip is highest with blackened titanium, moderate with stonewash, and lowest with zirblast. Earlier Orcas used tanto recurve and upswept recurve clip point blades.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.937",
+        "weight": "4.25",
+        "hasModularBalance": false,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "1025.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/", "type": "official", "note": "Sold direct in small drops; the V1.5 run sold out." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-orca-trainer",
+    "name": "Orca Trainer",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "family": "Orca",
+    "bladeStyle": "Trainer",
+    "priceRange": "$320–$420",
+    "versions": [
+      {
+        "versionSlug": "g10",
+        "version": "G10",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The G10 Orca Trainer puts the V1 Orca handle profile in G10 with a titanium trainer blade. It runs on bushings, with steel thrust washers in the blade so the pivot area of the titanium doesn't wear. It weighs 3.15 oz and comes in black, jade, or cream G10 and laminates, paired with anodized, blackened, or zirblast titanium, for $320–$380. The current run is billed as the last of the composite Orca Trainers.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.937",
+        "weight": "3.15",
+        "hasModularBalance": false,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "G-10",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (Ti blade)", "msrp": "320.00", "bladeMaterial": "Titanium" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/composite-ti-orca-trainer/", "type": "official", "note": "Final run sold direct." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "ultem",
+        "version": "Ultem",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The Ultem Orca Trainer has translucent butterscotch Ultem (PEI) handles in the V1 Orca profile, paired with a lightweight zirblast titanium trainer blade. At 2.49 oz it is the lightest JK knife, and JK calls it an infamous flipper. Like the G10 version it runs on bushings, with steel thrust washers in the blade to protect the titanium pivot area. It is part of the last run of composite Orca Trainers.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.937",
+        "weight": "2.49",
+        "hasModularBalance": false,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "Ultem",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (lightweight Ti blade)", "msrp": "420.00", "bladeMaterial": "Titanium" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/composite-ti-orca-trainer/", "type": "official", "note": "Final run sold direct; listed as Butterscotch Ultem." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-monarch",
+    "name": "Monarch",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Upswept Recurve Clip Point",
+    "priceRange": "$850–$1,200",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2019,
+        "description": "The Monarch is a collaboration between Julian Klein (JK Design) and Joseph Hansen (Hansen Metals), marked JK|JH on the handle. It started in 2019 as a lottery: a base Monarch for $850–$1,000 or one with a hand-ground blade for $1,000–$1,200, with full-dress knives auctioned on Instagram. It has 6-4 titanium handles, steel bushings with phosphor bronze washers, and an S35VN upswept recurve clip point blade, at about 9.9–10\" open and 4.2–4.5 oz. It has gone through a V1, a V2, and a V3; the V3 was a limited run of 10 in 2026. Secondary buyers recommend checking V2 handle gaps.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.875",
+        "weight": "4.26",
+        "hasModularBalance": false,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "machined", "type": "live", "label": "Machined Bevel", "msrp": "850.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" },
+          { "variantSlug": "hand-ground", "type": "live", "label": "Hand-Ground Blade", "msrp": "1000.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/", "type": "official", "note": "Released in small runs and lotteries; not a regular stock item." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-litetech",
+    "name": "LiteTech",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Clip Point",
+    "priceRange": "$1,050",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The LiteTech is JK Design's layered sandwich build: titanium liners with replaceable G10, Micarta, Ultem, or titanium scales and bolsters, held with T10 titanium screws on standoffs, plus floating G10 or Fat Carbon spacers. It has a bushing pivot, a 4.25\" S35VN blade, 9.875\" open length, and 4.4 oz weight, and it is the one JK model that needs longer 0.380\" pivots. It last sold for $1,050. JK still sells replacement scales, bolsters, spacers, and screws, and the Embargo borrows its handle profile.",
+        "latchType": "Unknown",
+        "pinSystem": "Other",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.875",
+        "weight": "4.4",
+        "hasModularBalance": false,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "G-10 / Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "1050.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-emissary",
+    "name": "Emissary",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Double Edge",
+    "priceRange": "$1,050",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2018,
+        "description": "The Emissary is one of JK Design's early custom balisongs, sold by lottery from 2018. It is a titanium sandwich build with G10 spacers and a thinner 0.125\" blade on bushings, known for its double-edged dagger blades in CTS-XHP. Listings put it at 9.75–10.1\" open and 5.1 oz, making it heavier than later JK knives. Julian Klein later reused the blade profile and grind of his favorite Emissary on the Embargo. Pricing came from the lottery; $1,050 is a dealer's price for a new one.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.75",
+        "weight": "5.1",
+        "hasModularBalance": false,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Stonewash",
+        "variants": [
+          { "variantSlug": "double-edge", "type": "live", "label": "Double Edge (CTS-XHP)", "msrp": "1050.00", "bladeStyle": "Dagger", "bladeMaterial": "Other" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-moonbear",
+    "name": "MoonBear",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Other",
+    "priceRange": "$850–$900",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The MoonBear is a Labworks x JK Design collab: Casey Edwards (Labworks) let JK Design bring his chanwich-style concept to market, with some design elements added by JK. It is named after Casey's dad's late dog. It has 6Al-4V titanium chanwich handles on bushings and an S35VN blade, at 10.1\" open and about 4.25 oz. It ships with spare hardware. Monochrome configurations sell for $850, and full polish for $900.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.1",
+        "weight": "4.25",
+        "hasModularBalance": false,
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "850.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/moonbear-balisong/", "type": "official", "note": "Sold direct in drops." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
   }
 ]
