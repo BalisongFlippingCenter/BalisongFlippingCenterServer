@@ -703,8 +703,9 @@
     "name": "Barebones",
     "maker": "BladeRunnerS Systems (BRS)",
     "makerSlug": "brs",
-    "bladeStyle": "Bayonet / Upswept Tanto",
-    "priceRange": "$224.99–$359.99",
+    "family": "Barebones",
+    "bladeStyle": "Bayonet",
+    "priceRange": "$224.99–$269.99",
     "versions": [
       {
         "versionSlug": "stainless",
@@ -754,13 +755,24 @@
           { "label": "BladeRunnerS Systems", "url": "https://www.bladerunnerssystems.com", "type": "official", "note": "In stock directly from the maker, including discounted blemished units sold as-is." },
           { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
         ]
-      },
+      }
+    ]
+  },
+  {
+    "slug": "brs-tibones",
+    "name": "Tibones",
+    "maker": "BladeRunnerS Systems (BRS)",
+    "makerSlug": "brs",
+    "family": "Barebones",
+    "bladeStyle": "Upswept Tanto",
+    "priceRange": "$359.99",
+    "versions": [
       {
-        "versionSlug": "titanium",
-        "version": "Tibones",
+        "versionSlug": "standard",
+        "version": "Standard",
         "discontinued": false,
         "releaseYear": 2020,
-        "description": "The Tibones is BRS's titanium take on the Barebones: titanium sandwich handles on a bushing system with the v2 Barebones blade, a 154CM upswept tanto with a crowned spine. At 4.3 oz it is a nimble flipper, offered in stonewash, green-anodized, and splatter-anodized finishes.",
+        "description": "The Tibones is BRS's titanium take on the Barebones, sold as its own model: titanium sandwich handles on a bushing system with the v2 Barebones blade, a 154CM upswept tanto with a crowned spine. At 4.3 oz it is a nimble flipper, offered in stonewash, green-anodized, and splatter-anodized finishes.",
         "overallLength": "9.875",
         "weight": "4.3",
         "pivotSystem": "Bushing",
@@ -1396,6 +1408,1232 @@
         ],
         "whereToFind": [
           { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Retired by Nabalis — check BST communities, eBay, and Reddit r/balisong for used listings." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-serif",
+    "name": "Serif",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": "Drop Point / Tanto",
+    "priceRange": "$800",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The Serif was MachineWise's first high-end flipper and is still the shop's reference design, a two-time Bali Awards winner for Best Grail and Superb Sound (2023 and 2024). It has Grade 5 titanium chanwich handles tapered toward the pivot, hidden zen pins, a bushing pivot with hardened stainless washers, and a 5.3\" blade. Hidden interchangeable brass weights in the handles tune the balance, which defaults to a light handle bias with the medium weights. Each knife is serialized, and the blade steel is listed on its QC card; retailers list S35VN in drop point and tanto shapes.",
+        "overallLength": "10.4",
+        "weight": "3.96",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Hidden Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "drop-point", "type": "live", "label": "Drop Point", "msrp": "800.00", "bladeStyle": "Drop Point", "bladeMaterial": "S35VN" },
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "800.00", "bladeStyle": "Tanto", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/serif-1", "type": "official", "note": "Sold directly as individually serialized units in small drops; frequently sold out." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-opus",
+    "name": "Opus",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": "Drop Point / Tanto",
+    "priceRange": "$850",
+    "versions": [
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The Opus V2 is founder Deylan Crawford's ground-up rework of the original Opus, sharing the Serif's dimensions and internals with a more aggressive, higher-grip handle profile. It uses Grade 5 titanium chanwich handles, hidden zen pins, a bushing pivot with hardened stainless washers, a 5.3\" blade, and hidden interchangeable brass weights (light handle bias by default). It is on MachineWise's Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades. Retailers list S35VN in drop point and tanto shapes.",
+        "overallLength": "10.4",
+        "weight": "3.96",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Hidden Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "drop-point", "type": "live", "label": "Drop Point", "msrp": "850.00", "bladeStyle": "Drop Point", "bladeMaterial": "S35VN" },
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "850.00", "bladeStyle": "Tanto", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/opus", "type": "official", "note": "Sold directly as individually serialized units in small drops; frequently sold out." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-tottori",
+    "name": "Tottori",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": "Other / Trainer",
+    "priceRange": "$550–$600",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "The Tottori is MachineWise's first sandwich-construction balisong and its entry into a more standard-sized package, at 10\" open with a 5.1\" blade. It has textured Grade 5 titanium handles (named for a patch of sand dunes in Japan), floating zen pins, and a bushing pivot with hardened stainless washers, with a very slight handle bias by default. It ships with two sets of spacer weights for tuning. Live blades are S35VN; trainers use a 440C blade.",
+        "overallLength": "10",
+        "weight": "3.92",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Sandwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "600.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "550.00", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/tottori", "type": "official", "note": "Sold directly in small serialized drops." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-maryn",
+    "name": "Maryn",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Maryn",
+    "bladeStyle": null,
+    "priceRange": "$365–$380",
+    "versions": [
+      {
+        "versionSlug": "original",
+        "version": "Original",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The Maryn is the knife MachineWise's shared blade platform is named after: Opus, SlifT, Prysma, and Maryn blades all fit its handles. Compared with MachineWise's earlier models it has much slimmer handles and moved to an industry-standard bushing pivot. It has Grade 5 (6Al-4V) titanium channel handles with sex-bolt pivots, 5.75\" handles, a 5\" S30V blade hardened to 60 HRC, and weighs 4.4 oz. Handles came raw or with custom anodizing, and an unsharpened blade was available on request. MachineWise reopened Maryn preorders as a Legacy Collection in 2026.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "4.4",
+        "hasModularBalance": false,
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (S30V)", "msrp": "365.00", "bladeStyle": "Unknown", "bladeMaterial": "Other" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/maryn-preorder", "type": "official", "note": "The original run is sold out; the 2026 Legacy Collection is sold as made-to-order preorders." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-maryn-lite",
+    "name": "Maryn Lite",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Maryn",
+    "bladeStyle": null,
+    "priceRange": "$195",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The Maryn Lite (sold as the Maryn Light) is the budget Maryn: all the benefits of the titanium Maryn in a lighter, cheaper package. It has 7075 aluminum channel handles, lightly reshaped from the Maryn's to put as much weight into the handles as possible, a bushing pivot, and an AEB-L blade at 59 HRC, for 3.6 oz total. Handles came black-anodized or clear, made to order, and an unsharpened blade was available on request. Its planned V2 trainer became the Prysma.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.6",
+        "hasModularBalance": false,
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (AEB-L)", "msrp": "195.00", "bladeStyle": "Unknown", "bladeMaterial": "AEB-L" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-slift",
+    "name": "SlifT",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": null,
+    "priceRange": "$300–$365",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The SlifT (\"Slim fifT\") was lightly influenced by MachineWise's fifT but has much slimmer handles and shares the Maryn's zen pin geometry. It was designed from the ground up to be a light, fast flipper at 3.9 oz while staying well balanced, with 6Al-4V titanium channel handles, a bushing pivot, hardened pressed zen pins, and an AEB-L blade. Handles came raw or in several anodized colors.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.9",
+        "hasModularBalance": false,
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (AEB-L)", "msrp": "300.00", "bladeStyle": "Unknown", "bladeMaterial": "AEB-L" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The SlifT V2 is a facelift of the V1 with the same blade shape and very similar weight and balance, but it adds the Prysma's removable weight system. It has Grade 5 titanium channel handles, pressed zen pins, a bushing pivot, and an S35VN blade with MachineWise's newer smooth bevel, and weighs 3.9 oz. It sits on the Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.9",
+        "hasModularBalance": true,
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (S35VN)", "msrp": "365.00", "bladeStyle": "Unknown", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-prysma",
+    "name": "Prysma",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Prysma",
+    "bladeStyle": null,
+    "priceRange": "$160",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": 2022,
+        "description": "The Prysma began as a refresh of the Maryn Lite, planned as the Maryn Lite V2 trainer before MachineWise renamed it. It was built to be as affordable as possible without cutting features: fully textured anodized 6061 aluminum channel handles, removable bottom weights for tuning the balance, bushing pivots, and a hardened 410 stainless trainer blade with a bite-handle indicator and chamfered spine. It sits on the Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.75",
+        "hasModularBalance": true,
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "160.00", "bladeMaterial": "410 Hardened Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Prysma V2 keeps the original Prysma's dimensions, 3.75 oz weight, and removable weight system, but reshapes the faces to be rounded and textured like the Maryn Lite's. It uses the same anodized 6061 aluminum channel handles, bushing pivots, and hardened 410 stainless trainer blade, and was later succeeded by the 7075 aluminum Prysma Pro.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.75",
+        "hasModularBalance": true,
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "160.00", "bladeMaterial": "410 Hardened Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-prysma-pro",
+    "name": "Prysma Pro",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Prysma",
+    "bladeStyle": "Trainer",
+    "priceRange": "$185",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2023,
+        "description": "The Prysma Pro (launched August 4, 2023) keeps the Prysma trainer's dimensions and weight system but moves to 7075 aluminum channel handles with rounded, textured faces that recall the Maryn Lite. It has a bushing pivot with hardened stainless washers, press-fit zen pins, a 5.25\" hardened 410 stainless trainer blade, and removable pivots in the handles for balance tuning (medium handle bias by default). It is on the Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades.",
+        "overallLength": "10.4",
+        "weight": "3.85",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "185.00", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Way of Knife", "url": "https://www.wayofknife.com/machinewise-prysma-pro-green-balisong-trainer-410ss-5-25-sw/", "type": "retailer", "note": "Not currently listed on the MachineWise store; stocked by retailers when available." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-embargo",
+    "name": "Embargo",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Upswept Recurve Clip Point",
+    "priceRange": "$750–$900",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2022,
+        "description": "The Embargo is JK Design's sandwich-built titanium flipper, designed in early 2021 and released at Blade Show 2022. Julian Klein combined the blade profile and grind of his favorite Emissary, the tang and face channels of the Orca, and the LiteTech's handle profile. It has 6Al-4V titanium handles with hidden zen pins, steel bushings with phosphor bronze washers, and an S35VN upswept recurve clip point blade, at just over 10\" open and 4.17–4.25 oz. Its visible weight system lets you add or move up to four pins along each handle end, and later runs added hole patterns and a range of finishes. The current drop is billed as the last round of Embargos.",
+        "latchType": "Unknown",
+        "pinSystem": "Hidden Zen Pins",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.25",
+        "weight": "4.2",
+        "hasModularBalance": true,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "upswept-recurve", "type": "live", "label": "Upswept Recurve Clip Point", "msrp": "750.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/embargo-balisong/", "type": "official", "note": "Final run sold direct, $750–$900 depending on configuration." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-regime",
+    "name": "Regime",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Teardrop / Spartan / Nighthawk",
+    "priceRange": "$250–$299",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Regime is JK Design's affordable flipper. Its 7075 aluminum handles and hardware are made on a Citizen Swiss lathe, which is what makes the price possible. It pairs a Nitro-V blade with in-house anodized or raw handles, at 10.06\" open and 3.4 oz. It was engineered to be as neutral as possible without its tail weights; adding them gives more momentum, and optional TPU handle inserts add more handle weight and change the sound. Blades come in Teardrop, Spartan (double edge), and Nighthawk shapes, plus a trainer. The first run (R1) sold for $299 in 2025; the current run is $250, with blemished units at $220.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.0625",
+        "weight": "3.42",
+        "hasModularBalance": true,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "teardrop", "type": "live", "label": "Teardrop", "msrp": "250.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "spartan", "type": "live", "label": "Spartan (Double Edge)", "msrp": "250.00", "bladeStyle": "Dagger", "bladeMaterial": "Other" },
+          { "variantSlug": "nighthawk", "type": "live", "label": "Nighthawk", "msrp": "250.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "250.00" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/embargo-balisong-copy/", "type": "official", "note": "Sold direct in drops; blemished units with slight handle color variation are discounted." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-orca",
+    "name": "Orca",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "family": "Orca",
+    "bladeStyle": "Recurve",
+    "priceRange": "$1,025–$1,075",
+    "versions": [
+      {
+        "versionSlug": "v1-5",
+        "version": "V1.5",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Orca is JK Design's titanium channel flipper, made in several runs: the original (only 12 were made), the V2 with full-channel handles, and the V1.5. The V1.5 has 6Al-4V titanium handles, an S35VN blade, steel bushings with phosphor bronze washers, 9.94\" open length, and 4.2–4.3 oz weight. Each of its 8 configurations offered a choice of full channel, V1 speed channel, double slot speed channel, or channel holes. Grip is highest with blackened titanium, moderate with stonewash, and lowest with zirblast. Earlier Orcas used tanto recurve and upswept recurve clip point blades.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.937",
+        "weight": "4.25",
+        "hasModularBalance": false,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "1025.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/", "type": "official", "note": "Sold direct in small drops; the V1.5 run sold out." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-orca-trainer",
+    "name": "Orca Trainer",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "family": "Orca",
+    "bladeStyle": "Trainer",
+    "priceRange": "$320–$420",
+    "versions": [
+      {
+        "versionSlug": "g10",
+        "version": "G10",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The G10 Orca Trainer puts the V1 Orca handle profile in G10 with a titanium trainer blade. It runs on bushings, with steel thrust washers in the blade so the pivot area of the titanium doesn't wear. It weighs 3.15 oz and comes in black, jade, or cream G10 and laminates, paired with anodized, blackened, or zirblast titanium, for $320–$380. The current run is billed as the last of the composite Orca Trainers.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.937",
+        "weight": "3.15",
+        "hasModularBalance": false,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "G-10",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (Ti blade)", "msrp": "320.00", "bladeMaterial": "Titanium" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/composite-ti-orca-trainer/", "type": "official", "note": "Final run sold direct." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "ultem",
+        "version": "Ultem",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The Ultem Orca Trainer has translucent butterscotch Ultem (PEI) handles in the V1 Orca profile, paired with a lightweight zirblast titanium trainer blade. At 2.49 oz it is the lightest JK knife, and JK calls it an infamous flipper. Like the G10 version it runs on bushings, with steel thrust washers in the blade to protect the titanium pivot area. It is part of the last run of composite Orca Trainers.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.937",
+        "weight": "2.49",
+        "hasModularBalance": false,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "Ultem",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer (lightweight Ti blade)", "msrp": "420.00", "bladeMaterial": "Titanium" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/composite-ti-orca-trainer/", "type": "official", "note": "Final run sold direct; listed as Butterscotch Ultem." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-monarch",
+    "name": "Monarch",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Upswept Recurve Clip Point",
+    "priceRange": "$850–$1,200",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2019,
+        "description": "The Monarch is a collaboration between Julian Klein (JK Design) and Joseph Hansen (Hansen Metals), marked JK|JH on the handle. It started in 2019 as a lottery: a base Monarch for $850–$1,000 or one with a hand-ground blade for $1,000–$1,200, with full-dress knives auctioned on Instagram. It has 6-4 titanium handles, steel bushings with phosphor bronze washers, and an S35VN upswept recurve clip point blade, at about 9.9–10\" open and 4.2–4.5 oz. It has gone through a V1, a V2, and a V3; the V3 was a limited run of 10 in 2026. Secondary buyers recommend checking V2 handle gaps.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.875",
+        "weight": "4.26",
+        "hasModularBalance": false,
+        "handleConstruction": "Unknown",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "machined", "type": "live", "label": "Machined Bevel", "msrp": "850.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" },
+          { "variantSlug": "hand-ground", "type": "live", "label": "Hand-Ground Blade", "msrp": "1000.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/", "type": "official", "note": "Released in small runs and lotteries; not a regular stock item." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-litetech",
+    "name": "LiteTech",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Clip Point",
+    "priceRange": "$1,050",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The LiteTech is JK Design's layered sandwich build: titanium liners with replaceable G10, Micarta, Ultem, or titanium scales and bolsters, held with T10 titanium screws on standoffs, plus floating G10 or Fat Carbon spacers. It has a bushing pivot, a 4.25\" S35VN blade, 9.875\" open length, and 4.4 oz weight, and it is the one JK model that needs longer 0.380\" pivots. It last sold for $1,050. JK still sells replacement scales, bolsters, spacers, and screws, and the Embargo borrows its handle profile.",
+        "latchType": "Unknown",
+        "pinSystem": "Other",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.875",
+        "weight": "4.4",
+        "hasModularBalance": false,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "G-10 / Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "1050.00", "bladeStyle": "Clip Point", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-emissary",
+    "name": "Emissary",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Double Edge",
+    "priceRange": "$1,050",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2018,
+        "description": "The Emissary is one of JK Design's early custom balisongs, sold by lottery from 2018. It is a titanium sandwich build with G10 spacers and a thinner 0.125\" blade on bushings, known for its double-edged dagger blades in CTS-XHP. Listings put it at 9.75–10.1\" open and 5.1 oz, making it heavier than later JK knives. Julian Klein later reused the blade profile and grind of his favorite Emissary on the Embargo. Pricing came from the lottery; $1,050 is a dealer's price for a new one.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "9.75",
+        "weight": "5.1",
+        "hasModularBalance": false,
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Stonewash",
+        "variants": [
+          { "variantSlug": "double-edge", "type": "live", "label": "Double Edge (CTS-XHP)", "msrp": "1050.00", "bladeStyle": "Dagger", "bladeMaterial": "Other" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jk-design-moonbear",
+    "name": "MoonBear",
+    "maker": "JK Design",
+    "makerSlug": "jk-design",
+    "bladeStyle": "Other",
+    "priceRange": "$850–$900",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The MoonBear is a Labworks x JK Design collab: Casey Edwards (Labworks) let JK Design bring his chanwich-style concept to market, with some design elements added by JK. It is named after Casey's dad's late dog. It has 6Al-4V titanium chanwich handles on bushings and an S35VN blade, at 10.1\" open and about 4.25 oz. It ships with spare hardware. Monochrome configurations sell for $850, and full polish for $900.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.1",
+        "weight": "4.25",
+        "hasModularBalance": false,
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "850.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "JK Design", "url": "https://jkdesign.us/product/moonbear-balisong/", "type": "official", "note": "Sold direct in drops." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-sirius",
+    "name": "Sirius",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Sirius",
+    "bladeStyle": "Tanto / Kukri",
+    "priceRange": "$126–$159",
+    "versions": [
+      {
+        "versionSlug": "v3",
+        "version": "V3",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Sirius is LDY's long-running aluminum flagship. The V3 is a channel build in 7075 aluminum on a bushing system, with a 440C live blade or 3Cr13 trainer, 256.35 mm (10.09\") open and 111.9 g. Its handles are anodized or ceramic coated.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.09",
+        "weight": "3.95",
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "149.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "129.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v4",
+        "version": "V4",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Sirius V4 offered a 440C tanto (256.3 mm / 10.09\" open, 110.6 g) or kukri (252.8 mm open, 108.8 g) blade in 7075 aluminum handles, sold in solid and Matrix or splash-ink anodized colorways for $149–$159. A Ti-plated blade edition, the Sirius Ti-Plate, had a dark corrosion-resistant finish between DLC and acid wash.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.09",
+        "weight": "3.90",
+        "handleConstruction": "Unknown",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "149.00", "bladeStyle": "Tanto", "bladeMaterial": "440C" },
+          { "variantSlug": "kukri", "type": "live", "label": "Kukri", "msrp": "149.00", "bladeStyle": "Kukri", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v4-5",
+        "version": "V4.5",
+        "discontinued": false,
+        "releaseYear": 2025,
+        "description": "The Sirius V4.5 refines the V4's blade and handle texture, with grooved Vertical or Diagonal handle patterns for grip (no functional difference between them). It keeps 7075 aluminum handles and 440C blades in tanto, stonewashed tanto, and kukri, plus a trainer. LDY's published V4 figures are 256.3 mm (10.09\") open and 110.6 g for the tanto.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.09",
+        "weight": "3.90",
+        "handleConstruction": "Unknown",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "156.00", "bladeStyle": "Tanto", "bladeMaterial": "440C" },
+          { "variantSlug": "kukri", "type": "live", "label": "Kukri", "msrp": "156.00", "bladeStyle": "Kukri", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "126.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/sirius-v4-5", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-corvus",
+    "name": "Corvus",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Sirius",
+    "bladeStyle": "Other",
+    "priceRange": "$129–$139",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Corvus was LDY's experimental balisong, a limited run of 280 units made before the final Sirius design, whose best elements LDY folded into the Sirius. It is a 7075 aluminum channel build on a bushing system, 254.39 mm (10.02\") open. The 440C live version weighs 117 g and the 3Cr13 trainer 113.4 g. Blades are Ti-plated, in standard or blackened finishes.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "4.13",
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "139.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "129.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-orion",
+    "name": "Orion",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$75–$105",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Orion is LDY's budget aluminum line. The V1 is a 7075 aluminum sandwich build on bushings, 254.46 mm (10.02\") open and 110.2 g, with a 440C live blade or 3Cr13 trainer.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "3.89",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "75.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v1-5",
+        "version": "V1.5",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Orion V1.5 brought new blade shapes, an adjustable weighted spacer on the trainer, reinforced pivots, precision bushings, and tested washers. It is 254.4 mm (10.02\") open and 105.7 g, in 7075 aluminum with a two-stage anodized finish on some colorways. A related Orion-S used a 'candwich' build.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "3.73",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "75.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Orion V2 rebalances the Orion toward neutral using carbon fiber spacers while keeping its momentum. It adds redesigned pivots and screws and functional side jimping. LDY hasn't published V2 measurements, so length and weight here are the V1.5's (254.4 mm, 105.7 g) on the same 140 mm handle.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.02",
+        "weight": "3.73",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "85.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/orion-v2-live", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2-5",
+        "version": "V2.5",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Orion V2.5 refines the V2's neutral balance and momentum, and adds an adjustable weight system, stronger side jimping, and distinct acoustics. LDY hasn't published V2.5 measurements, so length and weight here are the V1.5's (254.4 mm, 105.7 g) on the same 140 mm handle.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.02",
+        "weight": "3.73",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "99.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "89.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/orion-v2-5-live", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-kite-al",
+    "name": "Kite AL",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Kite",
+    "bladeStyle": "Other / Reverse Tanto",
+    "priceRange": "$69–$95",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": 2025,
+        "description": "The aluminum Kite turned the Kite-Beta's feedback into a budget-performance flipper, in a limited run of 280. It has 7075 aluminum channel liners with outer G10 scales on a bushing system and 142 mm handles. The 440C live version is 256.6 mm (10.10\") open and 117.2 g; the 3Cr13 trainer is 254.5 mm and 115.4 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.10",
+        "weight": "4.13",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "G-10 / Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "79.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "69.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v1-5",
+        "version": "V1.5",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Kite AL V1.5 is lighter than the V1 and closer to neutral. It adds an adjustable weight system, dual-stage CNC tolerances, anti-pinch pivot protection, dual-side reinforced pivots, and tuned acoustics, with 7075 aluminum channel liners and G10 scales. The OG blade is 256 mm (10.08\") open and 108.2 g, and the reverse tanto 254 mm and 107.8 g, both in 9Cr18 steel. The trainer (256 mm, 106.6 g) doubles as a bottle opener.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.08",
+        "weight": "3.82",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "G-10 / Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "og", "type": "live", "label": "OG", "msrp": "85.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "reverse-tanto", "type": "live", "label": "Reverse Tanto", "msrp": "85.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer / Bottle Opener", "msrp": "75.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/kite-al-v1-5-live-og", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-kite-ti",
+    "name": "Kite Ti",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "family": "Kite",
+    "bladeStyle": "Other / Reverse Tanto",
+    "priceRange": "$199–$249",
+    "versions": [
+      {
+        "versionSlug": "beta",
+        "version": "Kite-Beta",
+        "discontinued": true,
+        "releaseYear": 2025,
+        "description": "Kite-Beta was LDY's experimental titanium prototype, with a planned first run of 256 units. It uses heat-crystallized and anodized 6Al-4V titanium channel-liner handles with carbon fiber scales, a pinless build on bushings, and a 440C blade. It is 254 mm (10\") open and 115 g. It was LDY's first attempt at heat-treating titanium to strengthen a pinless design.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Pinless",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.00",
+        "weight": "4.06",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "og", "type": "live", "label": "OG", "msrp": "219.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "superstock", "type": "live", "label": "Superstock", "msrp": "249.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "production",
+        "version": "Production",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The production Kite Ti returned after a year of testing, and is much lighter than the Beta. It keeps 6Al-4V titanium channel liners, a pinless build, and bushings. With carbon fiber scales it weighs about 91 g (3.22 oz); with G10 Damascus scales, about 99 g. It comes with an OG or reverse tanto live blade, or as a trainer. LDY hasn't published its length, so the Beta's 254 mm is used here.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Pinless",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.00",
+        "weight": "3.22",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "og", "type": "live", "label": "OG", "msrp": "219.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "reverse-tanto", "type": "live", "label": "Reverse Tanto", "msrp": "219.00", "bladeStyle": "Other", "bladeMaterial": "440C" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "199.00" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/kite-ti-live-og", "type": "official", "note": "Sold direct; discounted B-stock is often listed." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-cygnus",
+    "name": "Cygnus",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$289–$569",
+    "versions": [
+      {
+        "versionSlug": "al",
+        "version": "AL",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Cygnus is LDY's multi-material sandwich design. The Cygnus-AL brings it to 7075 aluminum with silver-weave carbon fiber, built to order. It is 256.9 mm (10.11\") open and 109.6 g, with a 440C blade on bushings. The original Cygnus paired G10 or carbon fiber with 6Al-4V and TC21 titanium, an S35VN live blade, and zen pins (110.2 g).",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.11",
+        "weight": "3.87",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "289.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "evo",
+        "version": "EVO",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Cygnus EVO was a numbered run of 20 titanium Cygnus builds with carbon fiber and a set of swappable weights. LDY published measurements only for the titanium Cygnus it is based on: a sandwich of G10 or carbon fiber with 6Al-4V and TC21 titanium, zen pins, bushings, and an S35VN blade, 256.9 mm (10.11\") open and 110.2 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.11",
+        "weight": "3.89",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "569.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-vixen",
+    "name": "Vixen",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$360–$460",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "The Vixen is LDY's titanium flipper, sold as numbered custom-anodized builds as a live blade or a trainer, and used as a top prize in LDY's flipping competitions. A dealer lists it at 10\" open with a 4.4\" blade and 4.7 oz. LDY sells replacement Vixen hardware.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.0",
+        "weight": "4.7",
+        "handleConstruction": "Unknown",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "460.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "360.00" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-frank",
+    "name": "Frank",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$32.99–$129",
+    "versions": [
+      {
+        "versionSlug": "original",
+        "version": "Original",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "Frank is LDY's character-shaped fun project, a run of 250 units. Its cute head hides a flipper's edge and a deliberate tip weight. It has a refined chanwich build in 7075 aluminum on bushings, a 127 mm 440C blade, and 140 mm handles, for 254 mm (10\") open and 115.8 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.00",
+        "weight": "4.08",
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Flipper's Edge", "msrp": "129.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/ldy-frank", "type": "official", "note": "Sold direct." },
+          { "label": "DLT Trading", "url": "https://www.dlttrading.com/ldy-knives", "type": "retailer", "note": "US dealer for current LDY models." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "frank-p",
+        "version": "Frank-P",
+        "discontinued": true,
+        "releaseYear": 2024,
+        "description": "Frank-P is a plastic flipping-toy version of Frank, safe to flip anywhere. It has a POM (acetal) body with titanium plates (not glued, so you can remove them for custom anodizing) and steel weights and pivots. It is 253.5 mm (9.98\") open and only 73.6 g.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "9.98",
+        "weight": "2.60",
+        "handleConstruction": "Other",
+        "handleMaterial": "Acetal",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "32.99", "bladeMaterial": "Acetal" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-vega",
+    "name": "Vega",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$95",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": 2025,
+        "description": "The Vega is an LDY limited run of 229 units that debuted during the 2025 LDY Competition. It pairs G10 handles with titanium channel spacers in a new construction, with a 440C blade, 262.3 mm (10.33\") open and 103.3 g. Each one came with LDY's premium balisong case.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": false,
+        "overallLength": "10.33",
+        "weight": "3.64",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "G-10 / Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "95.00", "bladeStyle": "Other", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "No longer sold new; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-lyric",
+    "name": "Lyric",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$569",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Lyric is LDY's current flagship, mixing materials and machined in-house. It has TC21 titanium handles (stronger than standard TC4/Grade 5) with carbon fiber scales and a 131.4 mm S35VN blade. It is 259.8 mm (10.23\") open and 116–124 g depending on spacers. Included TC4 titanium spacers (3.28 g each) give handle bias, carbon fiber spacers (1.08 g) a light handle bias, and no spacers a neutral feel. Units are serial numbered.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.23",
+        "weight": "4.36",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "569.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/ldy-lyric", "type": "official", "note": "Sold direct as serial-numbered units." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ldy-anser",
+    "name": "Anser",
+    "maker": "LDY Balisong",
+    "makerSlug": "ldy",
+    "bladeStyle": "Other",
+    "priceRange": "$390–$999",
+    "versions": [
+      {
+        "versionSlug": "production",
+        "version": "Production",
+        "discontinued": false,
+        "releaseYear": 2026,
+        "description": "The Anser is an LDY x Will Hirsch collab, machined by LDY: a classic sandwich balisong in stonewashed Grade 5 (TC4) titanium with an adjustable weight system, close-to-neutral balance, and worry-stone ergonomic cutouts. Internal balance cutouts tune the acoustics, and multiple blade grinds add tip weight. The production version comes as a live blade or a false-edge trainer for $390–$420; numbered customs were $435 and up. LDY only says it's just over 4 oz and hasn't published a length, so 10\" and 4.1 oz are approximate.",
+        "pivotSystem": "Bushing",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "hasModularBalance": true,
+        "overallLength": "10.0",
+        "weight": "4.1",
+        "handleConstruction": "Sandwich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Stonewash",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "420.00", "bladeStyle": "Other", "bladeMaterial": "Other" },
+          { "variantSlug": "false-edge", "type": "trainer", "label": "False Edge", "msrp": "390.00", "trainerBlade": "false_edge" }
+        ],
+        "whereToFind": [
+          { "label": "LDY Balisong", "url": "https://ldybalisong.net/products/ldy-x-wh-anser-production", "type": "official", "note": "Sold direct." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
         ]
       }
     ]

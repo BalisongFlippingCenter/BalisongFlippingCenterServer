@@ -16,7 +16,7 @@
     "slug": "brs",
     "name": "BladeRunnerS Systems (BRS)",
     "country": "United States",
-    "knownFor": "Balisongs built around balance, precision, and quality, led by the flagship Alpha Beast, the neutral-handling Replicant, and the more affordable Barebones.",
+    "knownFor": "Balisongs built around balance, precision, and quality, led by the flagship Alpha Beast, the neutral-handling Replicant, and the more affordable Barebones and its titanium sibling, the Tibones.",
     "officialSiteUrl": "https://www.bladerunnerssystems.com",
     "logoUrl": null,
     "foundedYear": 2010,
@@ -36,6 +36,45 @@
     "instagramUrl": "https://www.instagram.com/nabalis_balisong/",
     "youtubeUrl": "https://www.youtube.com/@nabalis9626",
     "facebookUrl": "https://www.facebook.com/profile.php?id=100089112803164",
+    "twitterUrl": null
+  },
+  {
+    "slug": "machinewise",
+    "name": "MachineWise",
+    "country": "United States",
+    "knownFor": "Small-batch titanium balisongs CNC machined in-house in Phoenix, Arizona, led by the Serif and Opus V2 with hidden interchangeable brass weights, plus earlier flippers like the Maryn and SlifT and aluminum trainers, all on the shared Maryn blade platform.",
+    "officialSiteUrl": "https://www.machinewise.com",
+    "logoUrl": null,
+    "foundedYear": null,
+    "instagramUrl": "https://www.instagram.com/machinewise/",
+    "youtubeUrl": "https://www.youtube.com/@MachineWise",
+    "facebookUrl": null,
+    "twitterUrl": null
+  },
+  {
+    "slug": "jk-design",
+    "name": "JK Design",
+    "country": "United States",
+    "knownFor": "High-end titanium balisongs machined in-house by Julian Klein in Golden, Colorado, including the Embargo, Orca, LiteTech, and Emissary, the Monarch collab with Hansen Metals, and the Swiss-machined aluminum Regime. JK also sells its own pivots, bushings, and replacement parts.",
+    "officialSiteUrl": "https://jkdesign.us",
+    "logoUrl": null,
+    "foundedYear": 2015,
+    "instagramUrl": null,
+    "youtubeUrl": null,
+    "facebookUrl": null,
+    "twitterUrl": null
+  },
+  {
+    "slug": "ldy",
+    "name": "LDY Balisong",
+    "country": "China",
+    "knownFor": "Budget-performance aluminum flippers like the Sirius, Orion, and Kite AL, alongside titanium models such as the Kite Ti, Vixen, and Lyric, with published measurements for most models, an open-source 3D-printed trainer, and yearly LDY flipping competitions.",
+    "officialSiteUrl": "https://ldybalisong.net",
+    "logoUrl": null,
+    "foundedYear": null,
+    "instagramUrl": null,
+    "youtubeUrl": "https://www.youtube.com/@LDYOfficial",
+    "facebookUrl": null,
     "twitterUrl": null
   }
 ]
