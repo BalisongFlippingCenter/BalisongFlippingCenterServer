@@ -1411,5 +1411,327 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "machinewise-serif",
+    "name": "Serif",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": "Drop Point / Tanto",
+    "priceRange": "$800",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The Serif was MachineWise's first high-end flipper and is still the shop's reference design, a two-time Bali Awards winner for Best Grail and Superb Sound (2023 and 2024). It has Grade 5 titanium chanwich handles tapered toward the pivot, hidden zen pins, a bushing pivot with hardened stainless washers, and a 5.3\" blade. Hidden interchangeable brass weights in the handles tune the balance, which defaults to a light handle bias with the medium weights. Each knife is serialized, and the blade steel is listed on its QC card; retailers list S35VN in drop point and tanto shapes.",
+        "overallLength": "10.4",
+        "weight": "3.96",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Hidden Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "drop-point", "type": "live", "label": "Drop Point", "msrp": "800.00", "bladeStyle": "Drop Point", "bladeMaterial": "S35VN" },
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "800.00", "bladeStyle": "Tanto", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/serif-1", "type": "official", "note": "Sold directly as individually serialized units in small drops; frequently sold out." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-opus",
+    "name": "Opus",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": "Drop Point / Tanto",
+    "priceRange": "$850",
+    "versions": [
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": false,
+        "releaseYear": null,
+        "description": "The Opus V2 is founder Deylan Crawford's ground-up rework of the original Opus, sharing the Serif's dimensions and internals with a more aggressive, higher-grip handle profile. It uses Grade 5 titanium chanwich handles, hidden zen pins, a bushing pivot with hardened stainless washers, a 5.3\" blade, and hidden interchangeable brass weights (light handle bias by default). It is on MachineWise's Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades. Retailers list S35VN in drop point and tanto shapes.",
+        "overallLength": "10.4",
+        "weight": "3.96",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Hidden Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Chanwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "drop-point", "type": "live", "label": "Drop Point", "msrp": "850.00", "bladeStyle": "Drop Point", "bladeMaterial": "S35VN" },
+          { "variantSlug": "tanto", "type": "live", "label": "Tanto", "msrp": "850.00", "bladeStyle": "Tanto", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/opus", "type": "official", "note": "Sold directly as individually serialized units in small drops; frequently sold out." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-tottori",
+    "name": "Tottori",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": "Other / Trainer",
+    "priceRange": "$550–$600",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2024,
+        "description": "The Tottori is MachineWise's first sandwich-construction balisong and its entry into a more standard-sized package, at 10\" open with a 5.1\" blade. It has textured Grade 5 titanium handles (named for a patch of sand dunes in Japan), floating zen pins, and a bushing pivot with hardened stainless washers, with a very slight handle bias by default. It ships with two sets of spacer weights for tuning. Live blades are S35VN; trainers use a 440C blade.",
+        "overallLength": "10",
+        "weight": "3.92",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Sandwhich",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade", "msrp": "600.00", "bladeStyle": "Other", "bladeMaterial": "S35VN" },
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "550.00", "bladeMaterial": "440C" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/tottori", "type": "official", "note": "Sold directly in small serialized drops." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-maryn",
+    "name": "Maryn",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Maryn",
+    "bladeStyle": null,
+    "priceRange": "$365–$380",
+    "versions": [
+      {
+        "versionSlug": "original",
+        "version": "Original",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The Maryn is the knife MachineWise's shared blade platform is named after: Opus, SlifT, Prysma, and Maryn blades all fit its handles. Compared with MachineWise's earlier models it has much slimmer handles and moved to an industry-standard bushing pivot. It has Grade 5 (6Al-4V) titanium channel handles with sex-bolt pivots, 5.75\" handles, a 5\" S30V blade hardened to 60 HRC, and weighs 4.4 oz. Handles came raw or with custom anodizing, and an unsharpened blade was available on request. MachineWise reopened Maryn preorders as a Legacy Collection in 2026.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "4.4",
+        "hasModularBalance": false,
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (S30V)", "msrp": "365.00", "bladeStyle": "Unknown", "bladeMaterial": "Other" }
+        ],
+        "whereToFind": [
+          { "label": "MachineWise", "url": "https://www.machinewise.com/products/maryn-preorder", "type": "official", "note": "The original run is sold out; the 2026 Legacy Collection is sold as made-to-order preorders." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-maryn-lite",
+    "name": "Maryn Lite",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Maryn",
+    "bladeStyle": null,
+    "priceRange": "$195",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The Maryn Lite (sold as the Maryn Light) is the budget Maryn: all the benefits of the titanium Maryn in a lighter, cheaper package. It has 7075 aluminum channel handles, lightly reshaped from the Maryn's to put as much weight into the handles as possible, a bushing pivot, and an AEB-L blade at 59 HRC, for 3.6 oz total. Handles came black-anodized or clear, made to order, and an unsharpened blade was available on request. Its planned V2 trainer became the Prysma.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.6",
+        "hasModularBalance": false,
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (AEB-L)", "msrp": "195.00", "bladeStyle": "Unknown", "bladeMaterial": "AEB-L" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-slift",
+    "name": "SlifT",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "bladeStyle": null,
+    "priceRange": "$300–$365",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The SlifT (\"Slim fifT\") was lightly influenced by MachineWise's fifT but has much slimmer handles and shares the Maryn's zen pin geometry. It was designed from the ground up to be a light, fast flipper at 3.9 oz while staying well balanced, with 6Al-4V titanium channel handles, a bushing pivot, hardened pressed zen pins, and an AEB-L blade. Handles came raw or in several anodized colors.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.9",
+        "hasModularBalance": false,
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (AEB-L)", "msrp": "300.00", "bladeStyle": "Unknown", "bladeMaterial": "AEB-L" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The SlifT V2 is a facelift of the V1 with the same blade shape and very similar weight and balance, but it adds the Prysma's removable weight system. It has Grade 5 titanium channel handles, pressed zen pins, a bushing pivot, and an S35VN blade with MachineWise's newer smooth bevel, and weighs 3.9 oz. It sits on the Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.9",
+        "hasModularBalance": true,
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          { "variantSlug": "live", "type": "live", "label": "Live Blade (S35VN)", "msrp": "365.00", "bladeStyle": "Unknown", "bladeMaterial": "S35VN" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-prysma",
+    "name": "Prysma",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Prysma",
+    "bladeStyle": null,
+    "priceRange": "$160",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": 2022,
+        "description": "The Prysma began as a refresh of the Maryn Lite, planned as the Maryn Lite V2 trainer before MachineWise renamed it. It was built to be as affordable as possible without cutting features: fully textured anodized 6061 aluminum channel handles, removable bottom weights for tuning the balance, bushing pivots, and a hardened 410 stainless trainer blade with a bite-handle indicator and chamfered spine. It sits on the Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.75",
+        "hasModularBalance": true,
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "160.00", "bladeMaterial": "410 Hardened Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      },
+      {
+        "versionSlug": "v2",
+        "version": "V2",
+        "discontinued": true,
+        "releaseYear": 2023,
+        "description": "The Prysma V2 keeps the original Prysma's dimensions, 3.75 oz weight, and removable weight system, but reshapes the faces to be rounded and textured like the Maryn Lite's. It uses the same anodized 6061 aluminum channel handles, bushing pivots, and hardened 410 stainless trainer blade, and was later succeeded by the 7075 aluminum Prysma Pro.",
+        "overallLength": "10.4",
+        "pivotSystem": "Bushing",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pin",
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "weight": "3.75",
+        "hasModularBalance": true,
+        "handleMaterial": "6061 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "160.00", "bladeMaterial": "410 Hardened Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Discontinued; only available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "machinewise-prysma-pro",
+    "name": "Prysma Pro",
+    "maker": "MachineWise",
+    "makerSlug": "machinewise",
+    "family": "Prysma",
+    "bladeStyle": "Trainer",
+    "priceRange": "$185",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": false,
+        "releaseYear": 2023,
+        "description": "The Prysma Pro (launched August 4, 2023) keeps the Prysma trainer's dimensions and weight system but moves to 7075 aluminum channel handles with rounded, textured faces that recall the Maryn Lite. It has a bushing pivot with hardened stainless washers, press-fit zen pins, a 5.25\" hardened 410 stainless trainer blade, and removable pivots in the handles for balance tuning (medium handle bias by default). It is on the Maryn platform, so it takes Opus, SlifT, Prysma, and Maryn blades.",
+        "overallLength": "10.4",
+        "weight": "3.85",
+        "pivotSystem": "Bushings",
+        "latchType": "Latchless",
+        "pinSystem": "Zen Pins",
+        "hasModularBalance": true,
+        "balanceValue": null,
+        "handleConstruction": "Channel",
+        "handleMaterial": "7075 Aluminum",
+        "handleFinish": "Anodized",
+        "variants": [
+          { "variantSlug": "trainer", "type": "trainer", "label": "Trainer", "msrp": "185.00", "bladeMaterial": "Stainless Steel" }
+        ],
+        "whereToFind": [
+          { "label": "Way of Knife", "url": "https://www.wayofknife.com/machinewise-prysma-pro-green-balisong-trainer-410ss-5-25-sw/", "type": "retailer", "note": "Not currently listed on the MachineWise store; stocked by retailers when available." },
+          { "label": "Secondary Market / BST", "url": null, "type": "secondary", "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong." }
+        ]
+      }
+    ]
   }
 ]
