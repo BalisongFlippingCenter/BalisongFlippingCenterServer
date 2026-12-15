@@ -2637,5 +2637,193 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "fellowship-blades-pit-viper",
+    "name": "Pit Viper",
+    "maker": "Fellowship Blades",
+    "makerSlug": "fellowship-blades",
+    "bladeStyle": "Drop Point",
+    "priceRange": "$450",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": 2021,
+        "description": "The Pit Viper was Fellowship Blades' first balisong. It has grade 5 titanium channel handles and a hollow-ground CPM-154 drop point blade, and runs on bushings with washers. It is 10.25\" open with a 4.5\" blade and weighs 4.4 oz. It was also offered as a trainer, but no trainer specs or price were published. The $450 price is the last dealer listing (KnifeCenter), since Fellowship has no store of its own. Latch and pin details aren't published.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.25",
+        "weight": "4.4",
+        "hasModularBalance": false,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          {
+            "variantSlug": "drop-point",
+            "type": "live",
+            "label": "Drop Point",
+            "msrp": "450.00",
+            "bladeStyle": "Drop Point",
+            "bladeMaterial": "CPM 154"
+          }
+        ],
+        "whereToFind": [
+          {
+            "label": "Secondary Market / BST",
+            "url": null,
+            "type": "secondary",
+            "note": "Discontinued. Check BST communities, eBay, and Reddit r/balisong."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fellowship-blades-medusa",
+    "name": "Medusa",
+    "maker": "Fellowship Blades",
+    "makerSlug": "fellowship-blades",
+    "bladeStyle": "Clip Point",
+    "priceRange": "$450",
+    "versions": [
+      {
+        "versionSlug": "v1",
+        "version": "V1",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The Medusa has milled full-channel titanium handles with a tumbled finish, and runs on steel bushings with phosphor bronze washers. Its S35VN blade is milled and tumbled too. The maker's listing calls it an upswept clip point, though KnifeCenter listed it as a tanto. It is 10.25\" open with a 4.5\" blade and weighs 4.4 oz. It sold out quickly at Blade Show 2022, and flippers rate its performance highly. The $450 price comes from dealer listings, since Fellowship has no store of its own. Latch and pin details aren't published.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.25",
+        "weight": "4.4",
+        "hasModularBalance": false,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          {
+            "variantSlug": "clip-point",
+            "type": "live",
+            "label": "Upswept Clip Point",
+            "msrp": "450.00",
+            "bladeStyle": "Clip Point",
+            "bladeMaterial": "S35VN"
+          }
+        ],
+        "whereToFind": [
+          {
+            "label": "Arizona Custom Knives",
+            "url": "https://www.arizonacustomknives.com/knives-by-maker/fellowship-blades/",
+            "type": "retailer",
+            "note": "Sold in small batches from the maker; check for new listings."
+          },
+          {
+            "label": "Secondary Market / BST",
+            "url": null,
+            "type": "secondary",
+            "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fellowship-blades-empusa",
+    "name": "Empusa",
+    "maker": "Fellowship Blades",
+    "makerSlug": "fellowship-blades",
+    "bladeStyle": "Kukri",
+    "priceRange": "$593.75",
+    "versions": [
+      {
+        "versionSlug": "standard",
+        "version": "Standard",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The Empusa has skeletonized titanium channel handles, tuned for balance and flow, and a 4.6\" stonewashed CPM S35VN kukri blade. It runs on steel bushings with phosphor bronze washers. It is 10.35\" open and weighs 4.2 oz, and came in blue, green, and gray titanium. The $593.75 price is Blade HQ's listing, since Fellowship has no store of its own. Some dealer listings describe the blade as a recurved clip point instead. Latch and pin details aren't published.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.35",
+        "weight": "4.2",
+        "hasModularBalance": false,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          {
+            "variantSlug": "kukri",
+            "type": "live",
+            "label": "Kukri",
+            "msrp": "593.75",
+            "bladeStyle": "Kukri",
+            "bladeMaterial": "S35VN"
+          }
+        ],
+        "whereToFind": [
+          {
+            "label": "Blade HQ",
+            "url": "https://www.bladehq.com/cat--Fellowship-Blades--4995",
+            "type": "retailer",
+            "note": "Listed but out of stock."
+          },
+          {
+            "label": "Secondary Market / BST",
+            "url": null,
+            "type": "secondary",
+            "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong."
+          }
+        ]
+      },
+      {
+        "versionSlug": "speed-channel",
+        "version": "Speed Channel",
+        "discontinued": true,
+        "releaseYear": null,
+        "description": "The Speed Channel Empusa has extra channels milled into its titanium handles. Otherwise it matches the standard Empusa: a 4.6\" stonewashed CPM S35VN kukri blade on steel bushings and phosphor bronze washers, 10.35\" open. Blade HQ listed it in blue, green, and a purple-to-blue anodized fade for $593.75. Its own weight isn't published, so the standard Empusa's 4.2 oz is used. Latch and pin details aren't published.",
+        "latchType": "Unknown",
+        "pinSystem": "Unknown",
+        "balanceValue": null,
+        "pivotSystem": "Bushing",
+        "overallLength": "10.35",
+        "weight": "4.2",
+        "hasModularBalance": false,
+        "handleConstruction": "Channel",
+        "handleMaterial": "Titanium",
+        "handleFinish": "Other",
+        "variants": [
+          {
+            "variantSlug": "kukri",
+            "type": "live",
+            "label": "Kukri",
+            "msrp": "593.75",
+            "bladeStyle": "Kukri",
+            "bladeMaterial": "S35VN"
+          }
+        ],
+        "whereToFind": [
+          {
+            "label": "Blade HQ",
+            "url": "https://www.bladehq.com/item--Fellowship-Blades-Empusa-Balisong-w--189199",
+            "type": "retailer",
+            "note": "Listed but out of stock."
+          },
+          {
+            "label": "Secondary Market / BST",
+            "url": null,
+            "type": "secondary",
+            "note": "Also available used. Check BST communities, eBay, and Reddit r/balisong."
+          }
+        ]
+      }
+    ]
   }
 ]
